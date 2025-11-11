@@ -161,6 +161,10 @@ input {
     opacity: 0.4;
 }
 
+.timer__text-deadline {
+    color: red
+}
+
 .timer__item:not(:last-child) {
     margin-right: 3rem;
 }

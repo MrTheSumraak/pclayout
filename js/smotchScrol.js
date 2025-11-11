@@ -1,17 +1,18 @@
-const navBar = document.querySelector('.header__nav')
-const linkList = document.querySelectorAll('a')
+const navBar = document.querySelector('.header__nav');
+const linkList = document.querySelectorAll('a');
+console.log(linkList);
 
+linkList.forEach((item) => {
+  item.addEventListener('click', (ev) => {
+    ev.preventDefault();
 
-linkList.forEach ((item) => {
-   item.addEventListener('click', (ev) => {
-      ev.preventDefault()
+    const section = document.querySelector(item.getAttribute('href'));
 
-      const section = document.querySelector(linkList.getAttribute('href'))
-
-      section && section.scrollIntoView(section, {
-         block: 'start',
-         behavior: 'smoth',
-         inline: 'center'
-      })
-   })
-})
+    section &&
+      section.scrollIntoView({
+        block: 'start',
+        behavior: 'smooth',
+        inline: 'center',
+      });
+  });
+});
